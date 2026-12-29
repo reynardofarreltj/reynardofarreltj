@@ -1,4 +1,4 @@
-<h1 align="center">Hello! 👋,I'm Reynardo Farrel Tjahjono / C-14250124</h1>
+<h1 align="center">Hello! 👋,I'm Reynardo Farrel Tjahjono</h1>
 <h3 align="center">A Student from Indonesia</h3>
 
 - 🔭 I’m currently studying at [Petra Christian University](https://petra.ac.id/)
